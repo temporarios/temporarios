@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramirescell - Assistência Técnica de Celulares</title>
+    <meta name="description"
+        content="Assistência técnica especializada em Android e iPhone. Reparos e manutenções com orçamento sem compromisso e busca e entrega de aparelho.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="img/logo.png" alt="Ramirescell Logo"
+                    onerror="this.outerHTML='<span class=\'logo-text\'>RAMIRES<span>CELL</span></span>'">
+            </a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#solucoes" class="nav-link">Soluções</a>
+                <a href="#diferenciais" class="nav-link">Diferenciais</a>
+            </nav>
+            <a href="#cta" class="btn btn-outline btn-sm">Contato</a>
+        </div>
+    </header>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20com%20meu%20celular%21"
+        class="floating-wa" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-bg-image"></div>
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="badge">Assistência Técnica Especializada</div>
+                <h1 class="hero-title">Seu celular <span class="highlight">quebrou?</span><br>Nós resolvemos!</h1>
+                <p class="hero-subtitle">Especialistas em Android e iPhone. Reparos rápidos, peças de alta qualidade e
+                    garantia no serviço.</p>
+                <div class="hero-buttons">
+                    <a href="#cta" class="btn btn-primary btn-glow">Fazer Orçamento</a>
+                    <a href="https://wa.me/5511999999999" class="btn btn-whatsapp" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <img src="img/gemeos.png" alt="Especialistas Ramirescell" class="hero-founders-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Solutions Section (Reels style) -->
+    <section class="video-solutions" id="solucoes">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p>Reparamos, melhoramos e salvamos celulares todos os dias.</p>
+            </div>
+        </div>
+        <div class="video-slider-container">
+            <div class="video-slider" id="videoSlider">
+                <!-- Video Item 1 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video src="video/1.mp4" autoplay loop muted playsinline poster="img/logo.png"></video>
+                        <div class="video-overlay">
+                            <i class="fas fa-play play-icon"></i>
+                        </div>
+                        <div class="video-info">
+                            <button class="btn btn-sm btn-blur"
+                                onclick="window.open('https://wa.me/5511999999999', '_blank')">Fale com um
+                                especialista</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Video Item 2 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video src="video/2.mp4" autoplay loop muted playsinline poster="img/logo.png"></video>
+                        <div class="video-overlay">
+                            <i class="fas fa-play play-icon"></i>
+                        </div>
+                        <div class="video-info">
+                            <button class="btn btn-sm btn-blur"
+                                onclick="window.open('https://wa.me/5511999999999', '_blank')">Fale com um
+                                especialista</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Video Item 3 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video src="video/3.mp4" autoplay loop muted playsinline poster="img/logo.png"></video>
+                        <div class="video-overlay">
+                            <i class="fas fa-play play-icon"></i>
+                        </div>
+                        <div class="video-info">
+                            <button class="btn btn-sm btn-blur"
+                                onclick="window.open('https://wa.me/5511999999999', '_blank')">Fale com um
+                                especialista</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Additional placeholders indicating more content easily draggable -->
+                <div class="video-card">
+                    <div class="video-wrapper placeholder-video">
+                        <div class="mock-video-bg">
+                            <i class="fas fa-video"></i>
+                            <span>Mais em breve</span>
+                        </div>
+                        <div class="video-info">
+                            <button class="btn btn-sm btn-blur"
+                                onclick="window.open('https://wa.me/5511999999999', '_blank')">Fale com um
+                                especialista</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicos">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nossos Serviços</h2>
+                <p>Tudo o que seu smartphone precisa em um só lugar.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon-wrapper"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Troca de Tela</h3>
+                    <p>Telas originais e premium com garantia. Devolvemos a vida e a sensibilidade ao seu toque.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon-wrapper"><i class="fas fa-battery-full"></i></div>
+                    <h3>Troca de Bateria</h3>
+                    <p>Substituição por baterias de alta capacidade. Chega de viver na tomada!</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon-wrapper"><i class="fas fa-cogs"></i></div>
+                    <h3>Manutenção Geral</h3>
+                    <p>Limpeza química, desoxidação, reparos em placa e software.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="icon-wrapper"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Busca e Entrega</h3>
+                    <p>A comodidade de ter seu aparelho recolhido e entregue na sua casa ou trabalho.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="icon-wrapper"><i class="fas fa-plug"></i></div>
+                    <h3>Problemas de Carga</h3>
+                    <p>Troca de conectores e recuperação de trilhas de carregamento.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="icon-wrapper"><i class="fas fa-headphones"></i></div>
+                    <h3>Venda de Acessórios</h3>
+                    <p>Capinhas, películas, carregadores, cabos e fones de ouvido.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentials Section -->
+    <section class="differentials" id="diferenciais">
+        <div class="container">
+            <div class="diff-flex">
+                <div class="diff-image" data-aos="fade-right">
+                    <div class="tech-shape">
+                        <img src="img/logo.png" alt="Ramirescell Logo" class="diff-logo">
+                    </div>
+                </div>
+                <div class="diff-content" data-aos="fade-left">
+                    <h2>Por que escolher a Ramirescell?</h2>
+                    <p>Aliamos tecnologia, rapidez e transparência para oferecer a melhor experiência em serviços de
+                        manutenção.</p>
+                    <ul class="diff-list">
+                        <li>
+                            <i class="fas fa-check-circle check-icon"></i>
+                            <div>
+                                <strong>Orçamento sem compromisso</strong>
+                                <span>Você sabe exatamente quanto vai custar antes de fechar.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle check-icon"></i>
+                            <div>
+                                <strong>Atendimento rápido</strong>
+                                <span>A maioria dos reparos é realizada no mesmo dia!</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle check-icon"></i>
+                            <div>
+                                <strong>Técnicos especializados</strong>
+                                <span>Equipe com treinamento constante em novas tecnologias.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle check-icon"></i>
+                            <div>
+                                <strong>Apple & Android</strong>
+                                <span>Especialistas habilitados em todos os principais sistemas e modelos.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle check-icon"></i>
+                            <div>
+                                <strong>Busca e entrega do aparelho</strong>
+                                <span>Nós vamos até você para maior conforto.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Como Funciona?</h2>
+                <p>Simples, prático e sem complicações. Siga os passos.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>Entre em contato</h3>
+                    <p>Fale conosco pelo WhatsApp relatando o problema do seu aparelho.</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <h3>Receba o orçamento</h3>
+                    <p>Avaliamos a situação e enviamos um orçamento sem compromisso.</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Realizamos o reparo</h3>
+                    <p>Aprovando o valor, executamos o serviço com peças premium.</p>
+                </div>
+                <div class="step-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number">04</div>
+                    <div class="step-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Receba seu celular</h3>
+                    <p>Você recebe seu aparelho funcionando perfeitamente de volta!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>O que nossos clientes dizem</h2>
+                <p>A satisfação de quem confia na Ramirescell.</p>
+            </div>
+            <div class="testimo-grid">
+                <div class="testimo-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Troquei a tela do meu iPhone e ficou perfeito! Parecia que eu tinha acabado de
+                        tirar da caixa. Recomendo muito!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar"><i class="fas fa-user"></i></div>
+                        <span>Cliente Satisfeito</span>
+                    </div>
+                </div>
+                <div class="testimo-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Atendimento rápido e preço justo. Vieram buscar meu aparelho e me entregaram no
+                        mesmo dia, salvou minha vida no trabalho!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar"><i class="fas fa-user"></i></div>
+                        <span>Cliente Satisfeito</span>
+                    </div>
+                </div>
+                <div class="testimo-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Melhor assistência da região de Marialva! Resolveram um problema de placa que
+                        outra loja condenou."</p>
+                    <div class="client-info">
+                        <div class="client-avatar"><i class="fas fa-user"></i></div>
+                        <span>Cliente Satisfeito</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="cta-glow"></div>
+        <div class="container text-center" data-aos="zoom-in">
+            <h2>Peça seu orçamento agora!</h2>
+            <p>Seja para reparos complexos ou apenas trocar uma película, estamos prontos para atender você com o máximo
+                de agilidade.</p>
+            <a href="https://wa.me/5511999999999" class="btn btn-whatsapp btn-large" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i> FALAR NO WHATSAPP
+            </a>
+        </div>
+    </section>
+
+    <!-- Map & Location -->
+    <section class="location">
+        <div class="container container-md">
+            <div class="location-card" data-aos="fade-up">
+                <div class="location-info">
+                    <h3>Nossa Loja</h3>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--tech-neon); margin-right: 8px;"></i> Rua
+                        Washington Luiz 1097 A – Marialva</p>
+                    <p><i class="fas fa-clock" style="color: var(--tech-neon); margin-right: 8px;"></i> Atendimento em
+                        horário comercial</p>
+                </div>
+                <div class="map-container">
+                    <!-- Embed de mapa placeholder do Google Maps focado em Marialva -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14631.796684784918!2d-51.8028!3d-23.4862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb38eaaaaaaab%3A0x1!2sR.%20Washington%20Luiz%2C%201097%20-%20Centro%2C%20Marialva%20-%20PR!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="img/logo.png" alt="Ramirescell Logo" class="footer-logo"
+                        onerror="this.outerHTML='<span class=\'logo-text\'>RAMIRES<span>CELL</span></span>'">
+                    <p class="footer-desc">Assistência técnica de celulares e venda de acessórios especializados.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#solucoes">Soluções</a></li>
+                        <li><a href="#diferenciais">Diferenciais</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>Rua Washington Luiz 1097 A – Marialva</p>
+                    <p>Telefone / WhatsApp</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ramirescell. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Promo Modal -->
+    <div class="modal-overlay" id="promoModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-header">
+                <img src="img/autoral.png" alt="Autoral Logo" class="modal-logo"
+                    onerror="this.outerHTML='<span class=\'logo-text\'>AUTORAL<span>MÍDIA</span></span>'">
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title">ESSA LANDING PAGE PODE SER SUA</h3>
+                <div class="modal-offer">
+                    <p class="offer-desc">APROVEITE NOSSA PROMOÇÃO POR TEMPO LIMITADO:</p>
+                    <div class="offer-price">
+                        <span class="old-price">DE R$ 497,00</span>
+                        <span class="new-price">POR R$ 297,00</span>
+                        <span class="payment-type">"PAGAMENTO ÚNICO"</span>
+                    </div>
+                </div>
+                <div class="modal-support">
+                    <p>HOSPEDAGEM E SUPORTE:</p>
+                    <div class="support-price">
+                        <span class="old-price">DE R$ 89,90</span>
+                        <span class="new-price">POR R$ 59,90</span>
+                        <span class="payment-type">MENSAL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script for animations & sliders -->
+    <script src="main.js"></script>
+</body>
+
+</html>
